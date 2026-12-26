@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#176b45">
+<title>صدای نوجوان | کتابخانه صوتی مرکز شماره سه ساری</title>
+<style>
+:root{--green:#176b45;--mint:#eaf4ee;--ink:#20312a;--muted:#68756e}
+*{box-sizing:border-box}body{margin:0;background:#f6f8f6;color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.9}
+header{background:linear-gradient(135deg,#145b3b,#25835a);color:white;padding:28px 18px 34px}
+.wrap{max-width:900px;margin:auto;padding:0 16px}
+.brand{font-size:13px;opacity:.9}.logo{width:54px;height:54px;border:1px solid #ffffff88;border-radius:16px;display:grid;place-items:center;font-size:25px;margin-bottom:12px}
+h1{font-size:27px;margin:6px 0}.sub{margin:0;opacity:.92}
+main{margin-top:-17px}.panel{background:white;border-radius:18px;padding:18px;box-shadow:0 8px 26px #173d2810}
+input{width:100%;padding:14px 15px;border:1px solid #d5dfd8;border-radius:12px;font:inherit;font-size:15px;outline-color:var(--green)}
+.section{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:24px 2px 12px}
+h2{font-size:19px;margin:0}.count{font-size:12px;color:var(--muted)}
+.empty{padding:30px 12px;text-align:center;color:var(--muted);background:#fbfcfb;border:1px dashed #cbd8cf;border-radius:14px}
+.empty strong{display:block;color:var(--ink);font-size:16px;margin-bottom:6px}
+.note{font-size:13px;color:var(--muted);margin-top:20px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:28px 12px}
+.book{padding:14px;border:1px solid #e3ebe5;border-radius:14px;margin-top:10px}
+.book h3{margin:0 0 4px;font-size:16px}.book p{margin:0;color:var(--muted);font-size:13px}
+@media(min-width:650px){header{padding:40px 18px 48px}h1{font-size:34px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="logo" aria-hidden="true">♫</div>
+<div class="brand">مرکز فرهنگی‌هنری شماره سه ساری | مرکز علوم و نجوم</div>
+<h1>صدای نوجوان</h1>
+<p class="sub">کتابخانه صوتی نوجوان؛ جایی برای شنیدن، خواندن و کشف داستان‌ها</p>
+</div></header>
+<main class="wrap">
+<section class="panel">
+<input id="search" type="search" placeholder="جست‌وجوی نام کتاب یا نویسنده…" aria-label="جست‌وجوی کتاب">
+<div class="section"><h2>کتاب‌های صوتی</h2><span class="count" id="count">۰ کتاب</span></div>
+<div id="books" class="empty"><strong>به‌زودی کتاب‌های صوتی اینجا قرار می‌گیرند.</strong>در حال آماده‌سازی کتابخانه هستیم.</div>
+<p class="note">این نسخه، صفحه آغازین کتابخانه است. برای انتشار فایل‌های صوتی و فعال‌کردن پنل مدیریت، مرحله اتصال فضای ذخیره‌سازی و مدیریت محتوا باید جداگانه انجام شود.</p>
+</section>
+</main>
+<footer>صدای نوجوان | مرکز شماره سه ساری</footer>
+<script>
+const input=document.getElementById('search');
+input.addEventListener('input',()=>{const q=input.value.trim();document.getElementById('books').innerHTML=q?'<strong>نتیجه‌ای پیدا نشد.</strong>هنوز کتابی در کتابخانه ثبت نشده است.':'<strong>به‌زودی کتاب‌های صوتی اینجا قرار می‌گیرند.</strong>در حال آماده‌سازی کتابخانه هستیم.';});
+</script>
+</body></html>
